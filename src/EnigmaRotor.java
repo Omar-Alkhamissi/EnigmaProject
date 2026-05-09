@@ -1,14 +1,3 @@
-/**
- * Program Name: EnigmaRotor.java
- * Purpose: Model a single Enigma rotor: wiring permutation, current offset,
- *          forward (right-to-left) and backward (left-to-right) translation,
- *          and advance.
- * BASE CODE Coders: Eric Roberts and Jed Rembold, Willamette University, OR
- *
- * PROJECT CODER(S): Omar Alkhamissi (Section 1) Student# 1193956
- * Date: 2025-07-16
- */
- 
 public class EnigmaRotor {
     /* Instance variables */
     private final String wiring;      // 26-char permutation string (uppercase A-Z)

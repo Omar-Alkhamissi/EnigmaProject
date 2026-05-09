@@ -1,14 +1,3 @@
-/**
- * Program Name: EnigmaView.java
- * Purpose: Graphical user interface (view + event handling) for the Enigma simulator.
- * It loads a background image of an Enigma machine and draws rotors, keys, and lamps
- * that interact with the EnigmaModel.
- * BASE CODE Coders: Eric Roberts and Jed Rembold, Willamette University, OR
- * 
- * PROJECT CODER(S): Omar Alkhamissi (Section 1) Student# 1193956
- * Date: 2025-07-16
- */
-
 //imports
 
 import java.awt.BasicStroke;

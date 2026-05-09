@@ -1,13 +1,4 @@
 /**
- * Program Name: EnigmaConstants.java
- * Purpose: Constants used in the Enigma simulator.
- * BASE CODE Coders: Eric Roberts and Jed Rembold, Willamette University, OR
- * 
- * PROJECT CODER(S): Omar Alkhamissi (Section 1) Student# 1193956
- * Date: 2025-07-16
- */
-
-/**
  * Notes on the Enigma constants
  * -----------------------------
  * The early German Enigma machines include three rotors, which advance

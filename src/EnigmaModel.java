@@ -1,14 +1,3 @@
-/**
- * Program Name: EnigmaModel.java
- * Purpose: Back-end model for the Enigma simulator. Tracks key/lamp state,
- *          rotor settings, performs encryption, and notifies registered views.
- * NOTE: main() here launches the GUI (EnigmaView).
- * BASE CODE Coders: Eric Roberts and Jed Rembold, Willamette University, OR
- *
- * PROJECT CODER(S): Omar Alkhamissi (Section 1) Student# 1193956
- * Date: 2025-07-16
- */
-
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.Map;
